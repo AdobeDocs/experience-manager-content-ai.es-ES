@@ -17,9 +17,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: fb7ec4db1f4d90acc88b594de4c3e4ca720be2df
-workflow-type: ht
-source-wordcount: '1458'
+source-git-commit: 35b7b1df6d1a050979dd0f79429540cb054ef32e
+workflow-type: tm+mt
+source-wordcount: '1437'
 ht-degree: 100%
 ---
 
@@ -124,9 +124,6 @@ La Búsqueda por inteligencia artificial aplicada al contenido de AEM es un comp
 
 >[!VIDEO](https://video.tv.adobe.com/v/3497308)
 
->[!NOTE]
->
->Las funciones de búsqueda generativa se adquieren por separado mediante una SKU de IA. Póngase en contacto con su representante de ventas de Adobe para habilitarlo en su cuenta.
 
 ### Requisitos previos {#gensearch-prerequisites}
 
